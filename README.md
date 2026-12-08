@@ -14,6 +14,14 @@ I am a Full-Stack Developer with experience in developing and maintaining enterp
 
 I enjoy working with RESTful APIs, database management, business logic, and workflow-based applications. I am continuously improving my technical skills and exploring new technologies.
 
+### 🎓 Teaching Assistant (TA) – Maejo University
+*Faculty of Science, Information Technology | 2023 – 2025*
+
+- Assist in teaching and providing programming guidance to students.
+- Support courses including **Logic and Programming Techniques**, **Object-Oriented Programming (OOP)**, and **Server-Side Programming**.
+- Help students understand programming concepts, solve coding problems, and improve their development skills.
+- Strengthen communication, problem-solving, and mentoring skills through teaching and student support.
+
 ---
 
 ## 🚀 Featured Projects
