@@ -89,6 +89,7 @@ I enjoy working with RESTful APIs, database management, business logic, and work
 ## 📫 Contact Me
 
 - ✉️ Email: [yudoza032@gmail.com](mailto:yudoza032@gmail.com)
+- 💼 LinkedIn: [Thitikorn Phoungsuwan](https://www.linkedin.com/in/thitikorn-phoungsuwan-958a353b4/)
 - 💼 Facebook: [Thitikorn Phoungwan](https://www.facebook.com/thitikorn.phoungwan)
 - 📷 Instagram: [udo_nadoodz](https://www.instagram.com/udo_nadoodz)
 - 💻 GitHub: [yudoza032](https://github.com/yudoza032)
